@@ -10,6 +10,8 @@ metadata:
     related_skills: [homeassistant-management]
 ---
 
+> **MANAGED:** gwyntel/hermes-homeassistant is MANAGED and must be pull requested to make changes or updates. Do not edit in place on an agent host; PR this repo so the distro pin bump updates every agent.
+
 # Home Assistant Instance Management
 
 This is the deployment-specific layer for an installation using this repository. The target system is Home Assistant; the agent running these instructions may be Hermes, Claude Code, Codex, or another agent. Portable HA patterns and bundled validators are in `homeassistant-management`.
