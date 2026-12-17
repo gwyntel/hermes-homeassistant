@@ -11,6 +11,8 @@ metadata:
     related_skills: [homeassistant-cli]
 ---
 
+> **MANAGED:** gwyntel/hermes-homeassistant is MANAGED and must be pull requested to make changes or updates. Do not edit in place on an agent host; PR this repo so the distro pin bump updates every agent.
+
 # Home Assistant Management
 
 Manage HA config, build reliable automations, deploy custom integrations, validate YAML, and avoid common pitfalls. Bundles working validators you can run immediately after install. Home Assistant is the target-system dependency; the executing agent can be Hermes, Claude Code, Codex, or another agent. Use its native shell and HA integration/API capabilities rather than assuming Hermes tool names.
